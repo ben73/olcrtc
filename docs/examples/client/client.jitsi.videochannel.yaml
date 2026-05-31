@@ -8,7 +8,7 @@ auth:
 
 # Для jitsi: полный URL комнаты (https://host/room или host/room).
 # Должен совпадать с сервером.
-# Доступные серверы: meet1.arbitr.ru или meet.cryptopro.ru
+# Доступные серверы: meet1.arbitr.ru или meet.handyweb.org
 # Проверьте в браузере, какой работает в вашей сети.
 room:
   id: "https://meet1.arbitr.ru/REPLACE_WITH_ROOM_NAME"

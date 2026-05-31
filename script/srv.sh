@@ -1,6 +1,10 @@
 #!/bin/bash
 
 echo "ЕСЛИ У ВАС ЕСТЬ ПРОБЛЕМЫ - Я В КУРСЕ, ПРОЕКТ В БЕТЕ, ПО ПРОБЛЕМАМ В ЧАТ t.me/openlibrecommunity ИЛИ ВООБЩЕ НЕКУДА, ЖДИТЕ РЕЛИЗА"
+echo ""
+echo "МЕГАФОН: полный список скоро будет готов. У меня нету симки других операторов - поддержите: https://t.me/openlibrecommunity/68"
+echo "WB: ВБ СТРИМ начал банить аккаунты (и маркетплейс тоже) если сидите в звонке >12 часов. Проблема не в olcrtc. Примите риски."
+echo ""
 
 set -e
 
@@ -130,13 +134,13 @@ if [ "$CARRIER" = "jitsi" ]; then
     echo ""
     echo "Выберите Jitsi-сервер (проверьте в браузере, какой работает в вашей сети):"
     echo "  1) https://meet1.arbitr.ru/"
-    echo "  2) https://meet.cryptopro.ru/"
+    echo "  2) https://meet.handyweb.org/"
     echo "  3) Другой (ввести вручную)"
     read -p "Введите номер [1-3, по умолчанию: 1]: " JITSI_SERVER_CHOICE
 
     case "$JITSI_SERVER_CHOICE" in
         2)
-            JITSI_BASE_URL="https://meet.cryptopro.ru"
+            JITSI_BASE_URL="https://meet.handyweb.org"
             ;;
         3)
             read -p "Введите URL Jitsi-сервера: " JITSI_BASE_INPUT

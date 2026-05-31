@@ -7,7 +7,7 @@
 //	srv := tunnel.New(tunnel.Config{
 //	    Transport: "datachannel",
 //	    Carrier:   "jitsi",
-//	    // Use meet1.arbitr.ru or meet.cryptopro.ru - whichever works in your network
+//	    // Use meet1.arbitr.ru or meet.handyweb.org - whichever works in your network
 //	    RoomURL:   "https://meet1.arbitr.ru/myroom",
 //	    KeyHex:    "<64-char hex>",
 //	    DNSServer: "8.8.8.8:53",

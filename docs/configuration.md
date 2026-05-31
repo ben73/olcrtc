@@ -88,7 +88,7 @@ olcrtc /etc/olcrtc/client.yaml
 
 > **Jitsi-провайдер:** используйте тот сервер, который доступен в вашей сети. Проверьте оба в браузере и выберите рабочий:
 > - `https://meet1.arbitr.ru/` 
-> - `https://meet.cryptopro.ru/`
+> - `https://meet.handyweb.org/`
 
 ```yaml
 mode: srv
@@ -96,7 +96,7 @@ auth:
   provider: jitsi
 room:
   # Используйте тот Jitsi-сервер, который работает в вашей сети:
-  # https://meet1.arbitr.ru/ROOM  или  https://meet.cryptopro.ru/ROOM
+  # https://meet1.arbitr.ru/ROOM  или  https://meet.handyweb.org/ROOM
   id: "https://meet1.arbitr.ru/REPLACE_ME_WITH_ROOM_ID"
 crypto:
   key: "REPLACE_ME_WITH_64_HEX_CHARS"
@@ -114,7 +114,7 @@ auth:
   provider: jitsi
 room:
   # Используйте тот Jitsi-сервер, который работает в вашей сети:
-  # https://meet1.arbitr.ru/ROOM  или  https://meet.cryptopro.ru/ROOM
+  # https://meet1.arbitr.ru/ROOM  или  https://meet.handyweb.org/ROOM
   id: "https://meet1.arbitr.ru/REPLACE_ME_WITH_ROOM_ID"
 crypto:
   key: "REPLACE_ME_WITH_64_HEX_CHARS"
