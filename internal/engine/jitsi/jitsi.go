@@ -273,7 +273,7 @@ func (s *Session) Capabilities() engine.Capabilities {
 
 // Connect joins the Jitsi MUC (non-blocking) and waits for the Jingle
 // session-initiate asynchronously. This avoids blocking on the timeout when
-// no second participant is present — Jicofo only sends session-initiate once
+// no second participant is present - Jicofo only sends session-initiate once
 // another peer joins the room.
 func (s *Session) Connect(ctx context.Context) error {
 	if s.closed.Load() {
